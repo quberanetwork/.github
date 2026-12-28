@@ -9,7 +9,7 @@
 
 **Website**: [qubera.network](https://qubera.network)<br>
 **Roadmap**: [qubera.network/roadmap](https://qubera.network/roadmap/)<br>
-**X**: [@Quberanetwork](https://x.com/Quberanetwork)<br>
+**X**: [x.com/quberanetwork](https://x.com/quberanetwork)<br>
 **Telegram**: [t.me/quberanetwork](https://t.me/quberanetwork)
 
 <h2></h2>
