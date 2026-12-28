@@ -14,22 +14,6 @@
 
 <h2></h2>
 
-### Open source
-
-**[render](https://github.com/quberanetwork/render)** renders 3D films from the command line, on your own computer and without an account. It checks your scene first, tells you how long the film takes, and picks up where it stopped.
-
-Its example scene is a gold teapot:
-
-```console
-$ python3 render film teapot.blend --out teapot
-Scene     teapot.blend, 24 frames of 640 x 360 with 32 samples
-Machine   Apple M5 Max
-Frames    ━━━━━━━━━━━━━━━━━━━━  24 of 24 in 20s
-Film      teapot/film.mp4
-```
-
-<h2></h2>
-
 ### The network
 
 **Qubera Cloud**: ask SI a question, or turn a 3D scene into a film.<br>
