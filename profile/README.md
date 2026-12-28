@@ -29,7 +29,7 @@ Film      teapot/film.mp4
 ## The network
 
 **Qubera Cloud**: ask SI a question, or turn a 3D scene into a film.<br>
-**Qubera Compute**: GPUs to train AI models or render 3D scenes, and quantum processors to study molecules.<br>
+**Qubera Compute**: GPUs, NPUs, TPUs and quantum processors to train AI models, render 3D scenes and study molecules.<br>
 **Quantum Simulator**: run a circuit on a regular computer before you use a quantum processor.<br>
 **Quantum Agent**: describe an experiment in your own words, and get the circuit and its price.<br>
 **Nodes and Qubera Q1**: connect your own computer and get paid for work that passes its checks.<br>
