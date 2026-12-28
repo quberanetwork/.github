@@ -14,6 +14,12 @@
 
 <h2></h2>
 
+### Open source
+
+**[circuits](https://github.com/quberanetwork/circuits)** explains thirteen quantum circuits, from a coin flip to a hydrogen molecule, and runs them on your own computer.
+
+<h2></h2>
+
 ### The network
 
 **Qubera Cloud**: ask SI a question, or turn a 3D scene into a film.<br>
