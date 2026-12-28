@@ -35,5 +35,3 @@ Film      teapot/film.mp4
 **Nodes and Qubera Q1**: connect your own computer and get paid for work that passes its checks.<br>
 **Hardware Marketplace**: choose the machine that runs your task, or offer your machine at your own price.<br>
 **Quantum Layer 1**: records payments publicly, with signatures built to resist quantum attacks.
-
-Every task shows its maximum price before it starts, and ends with a signed receipt.
