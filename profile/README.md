@@ -18,6 +18,22 @@
 
 **[circuits](https://github.com/quberanetwork/circuits)** explains thirteen quantum circuits, from a coin flip to a hydrogen molecule, and runs them on your own computer.
 
+This searches for one right answer out of eight:
+
+```text
+$ node circuits run grover --seed 1
+000  ━                       7
+001  ━                       6
+010  ━                       8
+011  ━                       6
+100  ━                       6
+101  ━━━━━━━━━━━━━━━━━━━━  952
+110  ━                       6
+111  ━                       9
+
+101 came out most often.
+```
+
 <h2></h2>
 
 ### The network
