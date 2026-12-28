@@ -16,6 +16,18 @@
 
 ### Open source
 
+**[render](https://github.com/quberanetwork/render)** turns a 3D scene into a film on your own computer. It takes scenes from Blender, and from Maya, Houdini, 3ds Max, Unreal and other 3D programs as USD or FBX. Check your scene first, see how long the render takes, and continue a render that stopped.
+
+This renders the example scene, a gold teapot:
+
+```text
+$ python3 render film teapot.blend --out teapot
+Scene     teapot.blend, 24 frames of 640 x 360 with 32 samples
+Machine   Apple M5 Ultra with Blender 5.2.3
+Frames    ━━━━━━━━━━━━━━━━━━━━  24 of 24
+Film      teapot/film.mp4
+```
+
 **[circuits](https://github.com/quberanetwork/circuits)** explains thirteen quantum circuits, from a coin flip to a hydrogen molecule, and runs them on your own computer.
 
 This searches for one right answer out of eight:
