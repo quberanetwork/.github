@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="img/banner-phone.webp">
-  <img alt="Gold chip with the Qubera mark, its wires in warm light" src="img/banner.webp" width="100%">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/quberanetwork/.github/main/profile/img/banner-phone.webp">
+  <img alt="Gold chip with the Qubera mark, its wires in warm light" src="https://raw.githubusercontent.com/quberanetwork/.github/main/profile/img/banner.webp" width="100%">
 </picture>
 </p>
 
