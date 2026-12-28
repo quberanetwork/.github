@@ -12,7 +12,9 @@
 **X**: [@Quberanetwork](https://x.com/Quberanetwork)<br>
 **Telegram**: [t.me/quberanetwork](https://t.me/quberanetwork)
 
-## Open source
+<h2></h2>
+
+### Open source
 
 **[render](https://github.com/quberanetwork/render)** renders 3D films from the command line, on your own computer and without an account. It checks your scene first, tells you how long the film takes, and picks up where it stopped.
 
@@ -26,7 +28,9 @@ Frames    ━━━━━━━━━━━━━━━━━━━━  24 of 24
 Film      teapot/film.mp4
 ```
 
-## The network
+<h2></h2>
+
+### The network
 
 **Qubera Cloud**: ask SI a question, or turn a 3D scene into a film.<br>
 **Qubera Compute**: GPUs, NPUs, TPUs and quantum processors to train AI models, render 3D scenes and study molecules.<br>
