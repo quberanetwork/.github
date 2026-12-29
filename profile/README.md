@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-**Qubera is a decentralized compute network for the quantum era, powering SI, rendering and advanced workloads.** It connects all processing units in one network, for work that is too heavy for your own computer. Contributors share their machines and get paid for work that passes its checks.
+**Qubera is a decentralized compute network for the quantum era, powering SI, rendering and advanced workloads.** It connects all processing units in one network, for work that is too heavy for your own computer. Contributors share their hardware and get paid for work that passes its checks.
 
 **Website**: [qubera.network](https://qubera.network)<br>
 **Roadmap**: [qubera.network/roadmap](https://qubera.network/roadmap/)<br>
@@ -23,7 +23,7 @@ This renders the example scene, a gold teapot:
 ```text
 $ python3 render film teapot.blend --out teapot
 Scene     teapot.blend, 24 frames of 640 x 360 with 32 samples
-Machine   Apple M5 Ultra with Blender 5.2.3
+Hardware  Apple M5 Ultra with Blender 5.2.3
 Frames    ━━━━━━━━━━━━━━━━━━━━  24 of 24
 Film      teapot/film.mp4
 ```
@@ -55,5 +55,5 @@ $ node circuits run grover --seed 1
 **Quantum Simulator**: run a circuit on a regular computer before you use a quantum processor.<br>
 **Quantum Agent**: describe an experiment in your own words, and get the circuit and its price.<br>
 **Nodes and Qubera Q1**: connect your own computer and get paid for work that passes its checks.<br>
-**Hardware Marketplace**: choose the machine that runs your task, or offer your machine at your own price.<br>
+**Hardware Marketplace**: choose the hardware that runs your task, or offer your hardware at your own price.<br>
 **Quantum Layer 1**: records payments publicly, with signatures built to resist quantum attacks.
